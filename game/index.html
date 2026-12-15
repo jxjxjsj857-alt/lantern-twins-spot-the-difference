@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Twins — Spot the Difference</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div id="brand">
+      <div id="title">🏮 Lantern Twins</div>
+      <div id="subtitle">spot the difference</div>
+    </div>
+    <div id="levelBox">
+      <div id="levelName">Level 1 · Night Market</div>
+      <div id="pips" aria-label="differences found"></div>
+    </div>
+    <div id="counterBox">
+      <div id="counter">Found 0 of 5</div>
+      <div id="remain">5 differences remain</div>
+    </div>
+    <div id="timerBox">
+      <div id="timerText">2:30</div>
+      <div id="timerTrack"><div id="timerFill"></div></div>
+    </div>
+    <div id="scoreBox">
+      <div id="score">Score 0</div>
+      <div id="streak">Streak ×0</div>
+    </div>
+    <div id="buttons">
+      <button id="hintBtn" title="Hint (H)">💡 Hint <span id="hintCount">3</span></button>
+      <button id="pauseBtn" title="Pause (P)">⏸</button>
+      <button id="muteBtn" title="Sound (M)">🔊</button>
+    </div>
+  </header>
+
+  <canvas id="board" width="1280" height="600"></canvas>
+
+  <footer id="help">
+    Click a difference on either picture · move the mouse for the magnifier ·
+    arrow keys + Enter also mark · <b>H</b> hint · <b>P</b> pause · wrong clicks cost 5 seconds
+  </footer>
+
+  <div id="overlay" class="hidden">
+    <div id="overlayCard">
+      <h1 id="overlayTitle">Lantern Twins</h1>
+      <p id="overlayText"></p>
+      <div id="overlayStars"></div>
+      <button id="overlayBtn">Start</button>
+      <p id="overlaySmall"></p>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
